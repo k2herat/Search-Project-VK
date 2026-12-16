@@ -1,12 +1,3 @@
-#!/usr/bin/env python3
-"""VK MARCO Search Project — BM25F + CatBoostRanker.
-
-End-to-end reproduction of the Kaggle submission from raw competition files.
-
-Usage:
-    python solution.py --train --predict
-    python solution.py --predict --model-path ./vkmarco_work/catboost_model.cbm
-"""
 from __future__ import annotations
 
 import argparse
@@ -21,9 +12,7 @@ import numpy as np
 import pandas as pd
 from tqdm.auto import tqdm
 
-# ---------------------------------------------------------------------------
-# Configuration
-# ---------------------------------------------------------------------------
+
 BASE_PATH = '/kaggle/input/competitions/search-project-vk-ir-hse-fall-2026/'
 WORK_DIR = './vkmarco_work'
 CHUNK_DIR = os.path.join(WORK_DIR, 'chunks')
